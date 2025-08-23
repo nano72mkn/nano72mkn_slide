@@ -1,16 +1,30 @@
 ---
 theme: ../themes/slidev-theme-nano72mkn-theme
+themeConfig:
+  author: Shota Miyahira
+  company: スターフェスティバル株式会社
+  position: フロントエンドエンジニア
+  sns: 
+    x: nano72mkn
+  eventName: "Team Product Win Session Party! #9【大LT大会】"
+  date: 2024/10/03
+  avatar: /icons/icon.jpg
 ---
 
-# ー ごちクル ー<br />画像のLCP改善をしてみた
+# おじいちゃんに優しいUI作ってみた
 
-Team Product Win Session Party! #9【大LT大会】<br />2024/10/03
+---
+layout: about
+---
+
+- UI/UXに興味がある
+- Switch2当たりました
 
 ---
 layout: intro
 ---
 
-# LCPとは何なのか
+# おじいちゃんに優しいとは
 
 ## 01
 
@@ -56,3 +70,8 @@ function add(
   return computed(() => unref(a) + unref(b))
 }
 ```
+
+---
+
+ではどうするか  
+aaa

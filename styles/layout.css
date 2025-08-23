@@ -1,0 +1,92 @@
+@import url('https://fonts.googleapis.com/css2?family=Zen+Maru+Gothic&display=swap');
+
+:root {
+  /* default theme color */
+  /* can be overrided by uses `themeConfig` option */
+  --slidev-theme-primary: #ff9000;
+  --slidev-theme-gradation-start: #ff9000;
+  --slidev-theme-gradation-end: #ffab4e;
+}
+
+* {
+  font-family: "Zen Maru Gothic", sans-serif;
+}
+
+.font-sans {
+  font-family: "コーポレート・ロゴ（ラウンド） ver2", sans-serif;
+}
+
+.slidev-layout {
+  @apply py-14 px-18;
+}
+
+.slidev-layout.cover {
+  @apply h-full grid;
+
+  /* グラデーション */
+  background: linear-gradient(
+    to bottom,
+    var(--slidev-theme-gradation-start) 0%,
+    var(--slidev-theme-gradation-end) 100%
+  );
+
+  h1 {
+    @apply m-0 text-4xl leading-15 text-gray-700 text-center font-bold;
+    font-family: "コーポレート・ロゴ（ラウンド） ver2", sans-serif;
+  }
+
+  h1 + p {
+    @apply text-center text-gray-600 font-bold;
+  }
+
+  p {
+    @apply m-0;
+  }
+}
+
+.slidev-layout.intro {
+  @apply h-full grid;
+
+  /* グラデーション */
+  background: linear-gradient(
+    to bottom,
+    var(--slidev-theme-gradation-start) 0%,
+    var(--slidev-theme-gradation-end) 100%
+  );
+
+  h1 {
+    @apply text-5xl leading-20 text-center text-white font-bold;
+    font-family: "コーポレート・ロゴ（ラウンド） ver2", sans-serif;
+  }
+
+  /* ナンバリング */
+  h2 {
+    @apply fixed top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 -mt-3 text-[200px] font-bold text-white opacity-20;
+    font-family: "コーポレート・ロゴ（ラウンド） ver2", sans-serif;
+  }
+}
+
+/* h1スタイル */
+.slidev-layout.default,
+.slidev-layout.about {
+  h1 {
+    @apply mb-8 text-4xl font-bold text-gray-700;
+    font-family: "コーポレート・ロゴ（ラウンド） ver2", sans-serif;
+  }
+}
+
+.slidev-layout.default {
+  ol {
+    @apply list-decimal-leading-zero text-2xl;
+    /* list-style: decimal-leading-zero; */
+  }
+
+  /* テキストのみのスライド */
+  &:not(:has(> :not(p))) {
+    @apply flex flex-col justify-center items-center;
+
+    p {
+      @apply text-4xl font-bold text-center;
+    }
+  }
+}

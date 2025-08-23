@@ -16,6 +16,10 @@
   font-family: "コーポレート・ロゴ（ラウンド） ver2", sans-serif;
 }
 
+.slidev-layout {
+  @apply py-14 px-18;
+}
+
 .slidev-layout.cover {
   @apply h-full grid;
 
@@ -27,8 +31,7 @@
   );
 
   h1 {
-    @apply text-5xl leading-15 text-center font-bold m-0;
-    color: var(--slidev-theme-primary);
+    @apply m-0 text-4xl leading-15 text-gray-700 text-center font-bold;
     font-family: "コーポレート・ロゴ（ラウンド） ver2", sans-serif;
   }
 
@@ -63,27 +66,16 @@
   }
 }
 
-.slidev-layout.default {
-  @apply text-xl;
-
+/* h1スタイル */
+.slidev-layout.default,
+.slidev-layout.about {
   h1 {
-    @apply text-3xl leading-8 font-bold border-b-2 border-primary pb-4;
-    color: var(--slidev-theme-primary);
+    @apply mb-8 text-4xl font-bold text-gray-700;
     font-family: "コーポレート・ロゴ（ラウンド） ver2", sans-serif;
-  }
-
-  ol {
-    list-style: decimal-leading-zero;
   }
 }
 
 .slidev-layout.default {
-  h1 {
-    @apply text-3xl leading-8 font-bold border-b-2 border-primary pb-4;
-    color: var(--slidev-theme-primary);
-    font-family: "コーポレート・ロゴ（ラウンド） ver2", sans-serif;
-  }
-
   ol {
     @apply list-decimal-leading-zero text-2xl;
     /* list-style: decimal-leading-zero; */

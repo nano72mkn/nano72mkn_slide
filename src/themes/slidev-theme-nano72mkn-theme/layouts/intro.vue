@@ -3,5 +3,6 @@
     <div class="m-auto">
       <slot />
     </div>
+    
   </div>
 </template>

@@ -2,22 +2,29 @@
 theme: ../themes/slidev-theme-nano72mkn-theme
 themeConfig:
   author: Shota Miyahira
-  sns: nano72mkn
+  company: スターフェスティバル株式会社
+  position: フロントエンドエンジニア
+  sns: 
+    x: nano72mkn
   eventName: "Team Product Win Session Party! #9【大LT大会】"
   date: 2024/10/03
+  avatar: /icons/icon.jpg
 ---
 
 # おじいちゃんに優しいUI作ってみた
 
 ---
-src: ./about.md
+layout: about
 ---
+
+- UI/UXに興味がある
+- Switch2当たりました
 
 ---
 layout: intro
 ---
 
-# LCPとは何なのか
+# おじいちゃんに優しいとは
 
 ## 01
 
